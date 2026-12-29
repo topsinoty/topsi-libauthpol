@@ -1,10 +1,10 @@
 package main
 
 import (
-	"topsinoty.com/lib/go/wire"
-	"topsinoty.com/modules/libauthpol/core"
-	"topsinoty.com/os/share/contracts/provide/policy"
-	"topsinoty.com/os/share/contracts/types"
+	"github.com/topsinoty/topsi-lib/go/types"
+	"github.com/topsinoty/topsi-lib/go/wire"
+	"github.com/topsinoty/topsi-libauthpol/bindings/policy"
+	"github.com/topsinoty/topsi-libauthpol/core"
 )
 
 func init() {

@@ -3,8 +3,8 @@ package core_test
 import (
 	"testing"
 
-	"topsinoty.com/lib/go/test"
-	"topsinoty.com/modules/libauthpol/core"
+	"github.com/topsinoty/topsi-lib/go/test"
+	"github.com/topsinoty/topsi-libauthpol/core"
 )
 
 func declared() []core.Rule {

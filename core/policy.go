@@ -4,7 +4,7 @@ import (
 	"slices"
 	"strings"
 
-	"topsinoty.com/lib/go/values"
+	"github.com/topsinoty/topsi-lib/go/values"
 )
 
 type Rule struct {
