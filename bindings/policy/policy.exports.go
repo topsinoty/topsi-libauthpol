@@ -6,7 +6,7 @@ import (
 	"go.bytecodealliance.org/cm"
 )
 
-// Exports represents the caller-defined exports from "os:policy/policy@0.5.0".
+// Exports represents the caller-defined exports from "os:policy/policy@0.6.0".
 var Exports struct {
 	// Check represents the caller-defined, exported function "check".
 	//

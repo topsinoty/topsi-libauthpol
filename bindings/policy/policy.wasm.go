@@ -7,10 +7,10 @@ import (
 	"go.bytecodealliance.org/cm"
 )
 
-// This file contains wasmimport and wasmexport declarations for "os:policy@0.5.0".
+// This file contains wasmimport and wasmexport declarations for "os:policy@0.6.0".
 
-//go:wasmexport os:policy/policy@0.5.0#check
-//export os:policy/policy@0.5.0#check
+//go:wasmexport os:policy/policy@0.6.0#check
+//export os:policy/policy@0.6.0#check
 func wasmexport_Check(action0 *uint8, action1 uint32, roles0 *types.ID, roles1 uint32, rules0 *types.Rule, rules1 uint32, target0 *uint8, target1 uint32) (result *cm.Result[Error, struct{}, Error]) {
 	action := cm.LiftString[types.ID]((*uint8)(action0), (uint32)(action1))
 	roles := cm.LiftList[types.Ids]((*types.ID)(roles0), (uint32)(roles1))

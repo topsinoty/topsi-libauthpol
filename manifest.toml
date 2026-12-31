@@ -1,0 +1,10 @@
+name = 'libauthpol'
+version = '0.3.0'
+imports = []
+exports = ['os.policy#Policy@0.6.0']
+needs = []
+
+[limits]
+memory-bytes = 16777216
+threads = 4
+outstanding-calls = 4
