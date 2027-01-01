@@ -2,8 +2,12 @@ name = "libauthpol"
 version = "0.3.0"
 dependencies = []
 exports = []
+system = "host"
 
 [limits]
 memory-bytes = 16777216
 threads = 4
 outstanding-calls = 4
+
+[remotes]
+host = "https://topsinoty.com/assets/system"

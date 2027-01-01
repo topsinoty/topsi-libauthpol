@@ -4,8 +4,8 @@ package main
 import (
 	"github.com/topsinoty/topsi-lib/go/types"
 	"github.com/topsinoty/topsi-lib/go/wire"
-	"github.com/topsinoty/topsi-libauthpol/bindings/policy"
-	"github.com/topsinoty/topsi-libauthpol/core"
+	"github.com/topsinoty/topsi-libauthpol/src/bindings/policy"
+	"github.com/topsinoty/topsi-libauthpol/src/core"
 )
 
 func init() {

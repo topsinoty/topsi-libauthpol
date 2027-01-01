@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/topsinoty/topsi-lib/go/test"
-	"github.com/topsinoty/topsi-libauthpol/core"
+	"github.com/topsinoty/topsi-libauthpol/src/core"
 )
 
 func declared() []core.Rule {
