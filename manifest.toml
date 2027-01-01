@@ -1,8 +1,7 @@
-name = 'libauthpol'
-version = '0.3.0'
-imports = []
-exports = ['os.policy#Policy@0.6.0']
-needs = []
+name = "libauthpol"
+version = "0.3.0"
+dependencies = []
+exports = []
 
 [limits]
 memory-bytes = 16777216
