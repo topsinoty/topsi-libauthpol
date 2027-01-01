@@ -10,4 +10,4 @@ threads = 4
 outstanding-calls = 4
 
 [remotes]
-host = "https://topsinoty.com/assets/host"
+host = "https://topsinoty.github.io/portfolio"
